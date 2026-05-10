@@ -1,0 +1,62 @@
+git/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# WordPress
+/wordpress/wp-config.php
+/wordpress/wp-content/uploads/*
+/wordpress/wp-content/backup-*
+/wordpress/.htaccess
+
+# Docker
+.env
+docker-compose.override.yml
+
+# Development
+.vscode/
+.idea/
+*.log
+*.swp
+*.swo
+*~
+.project
+.settings
+.buildpath
+
+# OS
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# IDE
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Dependencies
+composer.lock
+package-lock.json
+yarn.lock
+
+# Build
+/dist
+/build
+.cache
+
+# Backup files
+*.backup
+*.bak
+*.tmp
+
+# Sensitive files
+.env.local
+.env.*.local
+.rsa_id
